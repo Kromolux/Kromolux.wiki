@@ -129,6 +129,10 @@ How to copy a file?
 * `cp −R [−H|−L|−P] [−fip] source_file... target`
 * type `cp -r <source> <target>` ⇒ `cp -r ~/projects/shell_00 ~/projects/shell_00v2`
 
+How to copy files and subdirectories?
+* type `cp -r <source>** <target>`
+* type `cp -r ~/projects/c_01_check/** ~/projects/c_01_v2/` in the terminal
+
 How to copy a file from an external resource?
 * Wget - The non-interactive network downloader.
 * `wget [option]... [URL]...`
@@ -219,6 +223,10 @@ What does "POSIX" mean?
 * POSIX Portable Operating System Interface
 
 What is a magic file?
+* file — determine file type
+* `file [-bcdEhiklLNnprsSvzZ0] [--apple] [--extension] [--mime-encoding] [--mime-type] [-e testname] [-F separator] [-f namefile] [-m magicfiles] [-P name=value] file ...`
+* `file -C [-m magicfiles]`
+* `file [--help]`
 * magic — file command's magic pattern file
 * `<offset> <type> <test> <message>`
 * The most important thing to remember is that each line in the file specifies a test. Each test is made up of 4 items, which are separated by one or more whitespace characters (usually tabs, but spaces appear to work as well):
@@ -229,5 +237,18 @@ message – the message to be printed if the comparison succeeds
 * `file -C -m <your magic file>`
 * `file -m <your magic file>`
 
+How to check occupied space on disk?
+* `du -sh *`
 
+How to create my own Makefile?
+* `touch Makefile` to create the file
+* then add all the necessary lines from the tutorial
+  * https://noahloomans.com/tutorials/makefile/
+  * https://makefiletutorial.com/
+
+How to install Valgrind on Linux?
+* type `apt install valgrind`
+
+How to check actual Valgrind version?
+* type `valgrind --version`
 
