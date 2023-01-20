@@ -255,3 +255,18 @@ How to check actual Valgrind version?
 How to check for memory leaks?
 * use `valgrind --leak-check=full <executeble file>`
 
+How to create my own library?
+* ar - create, modify, and extract from archives
+* `ar [-X32_64] [-]p[mod] [--plugin name] [--target bfdname] [--output dirname] [relpos] [count] archive [member...]`
+* `r` Insert the files member... into archive (with replacement).
+* `c` Create the archive.
+* You need the compiled *.o files
+* 'ar rc <library name>.a <inputfile0>.o ...<inputfilen>.o`
+* `ranlib libstr.a` creates an index in the library
+
+How to use my own library?
+* Use the `-L<path> -l<libraryname>`
+* `libstr.a`
+* `gcc -Wall -Wextra -Werror <filename1> -L. -lstr`
+* `-I <dir>` Add directory to include search path
+* `-L <dir>` Add directory to library search path
