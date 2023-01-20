@@ -52,6 +52,15 @@ How to find/show files and folders/directories?
 
 How to read the contend of a file? `cat <filename>`
 
+How to get information a file content?
+* wc — word, line, and byte or character count
+* `wc [−c|−m] [−lw] [file...]`
+* type `wc *.txt` in the terminal
+* type `echo *.txt` in the terminal
+* type `wc -l <filename>` to count the number of lines
+* type `wc -w <filename>` to count the number of words
+* type `wc -c <filename>` to count the number of characters
+
 How to read the contend of a file partly?
 * head — copy the first part of files
   * `head [−n number] [file...]`
@@ -68,3 +77,157 @@ How to look up in a file and echo the line?
 * type `grep <searchword> <filename>` in the terminal to show all lines that include `<searchword>`
 * type `grep -v <serachword> <filename>` to show all lines that not include `<searchword> -i` turns searchword into case insensitiv one
 * `grep -m5 "commit"` will only show 5 lines with the chars "commit " in it
+
+How to read the full contend of a file?
+* type more <filename> in the terminal
+* to look up inside the file use /<*> it is case sensitiv
+
+How to change the date last modified of a file?
+* touch — change file access and modification times
+* `touch [−acm] [−r ref_file|−t time|−d date_time] <filename>`
+* type `touch -t YYYYMMDD <filename>` in the terminal
+
+How to create a new file?
+* type `touch <filename> <filename2> ... <filenameN>` in the terminal it is possible to create multiple files at once
+* with `touch <filename>{1..n}` you can create multiple files at once
+
+How to change the timestamp of a symbolic link? type touch -h -t <CCYYMMDDhhmm> <filename> in the terminal``
+
+How to create a variable in the shell? `type <varname> =<content> in the terminal`
+
+How to read the contents of a variable? `show`
+
+How to create a subshell? `type sh in the terminal`
+
+How to leave a sub- shell? `type exit in the terminal`
+
+How to show the environment variables?
+* env — set the environment for command invocation
+* `env [−i] [name=value]... [utility [argument...]]`
+* type `env` in the terminal to see all variables
+
+How to make a variable available in a subshell? `type export <varname> in the terminal`
+
+How to use a placeholder in the terminal?
+* type `?` for a single character ⇒ `t???.*` will show every file beginning with letter 't' and maximum of 4 letters
+* `*` for everything ⇒ `t*.*` will show every txt file beginning with a 't' in the current folder
+
+How to link files? Create a symbolic link?
+* ln — link files
+* `ln [−fs] [−L|−P] <source_file> <target_file>`
+* type `ln -fs <source_file> <target_file>`
+  * −f Force existing destination pathnames to be removed to allow the link.
+  * −s Create symbolic links instead of hard links. If the −s option is specified, the −L and −P options shall be silently ignored.
+
+How to move a file?
+* mv — move files
+* `mv [−if] <source_file> <target_file>`
+* type `mv <filename> <path>` in the terminal
+
+How to copy a file?
+* cp — copy files
+* `cp −R [−H|−L|−P] [−fip] source_file... target`
+* type `cp -r <source> <target>` ⇒ `cp -r ~/projects/shell_00 ~/projects/shell_00v2`
+
+How to copy a file from an external resource?
+* Wget - The non-interactive network downloader.
+* `wget [option]... [URL]...`
+* in the current folder type `wget <ATTACHMENT URL> <filename>`
+
+How to compare to files?
+* patch - apply a diff file to an original
+* `patch [options] [originalfile [patchfile]]`
+
+How to unzip a .tar.gz file? `tar -xvzf <filename>.tar.gz`
+* Examples:
+* `tar -cf archive.tar foo bar` Create archive.tar from files foo and bar.
+* `tar -tvf archive.tar` List all files in archive.tar verbosely.
+* `tar -xf archive.tar` Extract all files from archive.tar.
+* Main operation mode:
+  * -c, --create  create a new archive
+  * -t, --list  list the contents of an archive
+  * -x, --extract, --get  extract files from an archive
+  * -f, --file=ARCHIVE  use archive file or device ARCHIVE
+  * -v, --verbose  verbosely list files processed
+
+How to edit an output stream?
+* sed — stream editor
+* `sed [−n] script [file...]`
+* `sed [−n] −e script [−e script]... [−f script_file]... [file...]`
+* `sed [−n] [−e script]... −f script_file [−f script_file]... [file...]`
+* script → `"s/.sh//"`
+  * `s/` → [2addr]s/BRE/replacement/flags
+  * `.sh` → shall be replaced
+  * `//` → by nothing
+
+How to cut selected fields of a line in a file?
+* cut — cut out selected fields of each line of a file
+* `cut −b list [−n] [file...]`
+* `cut −c list [file...]`
+* `cut −f list [−d delim] [−s] [file...]`
+* `cut -b 8-` binary cut at the beginning of byte 8 open end
+
+How to echo a char or a string?
+* `echo '*'`
+* `echo "*"`
+* `echo \*`
+
+How to open a calculator in the Shell?
+* type `bc` in the terminal
+* type for example `6*7` ⇒ 42
+* x=6 '\n' y=7'\n' x*y ⇒ 42
+* to leave type `quit`
+
+How to end a process that is waiting for input?
+* `CTRL + D`
+* `CTRL + C`
+* `CTRL + \`
+
+What are the default streams? 
+* 0 - stdin - standard input
+* 1 - stdout - standard output
+* 2 - stderr - standard error
+
+How to redirect the output of a function to another one as input? `|` pipe
+* type `<function1> | <function2>` to redirect
+
+How to redirect the output of a function to a file? `>` redirect out
+* type `<function> > <filename>` in the terminal to overwrite an existing file
+* type `<function> >> <filename>` in the terminal to concatenate an existing file
+
+How to redirect the error output to a file? `2>` redirect stderr out
+* type `<function> 2> <filename>` in the terminal
+
+How to redirect stdout and stderr in one file?
+* type `<function> [arg] > <filename> 2>&1`
+
+How to input a file to a function? `<` redirect in
+* type `<function> [arg] < <filename>` in the terminal
+
+How to write directly into a file? `>` `>>`
+* type `echo <content to add> >> <filename>` to concatenate
+* type `echo <content to add> > <filename>` to overwrite existing file
+
+How to send multiple texts to a function? `<<` heredoc
+* type `<function> << <text to stop the input>`
+
+How to return the user id?
+* id — return user identity
+* `id −u [−nr] [user]`
+
+What does "POSIX" mean?
+* POSIX Portable Operating System Interface
+
+What is a magic file?
+* magic — file command's magic pattern file
+* `<offset> <type> <test> <message>`
+* The most important thing to remember is that each line in the file specifies a test. Each test is made up of 4 items, which are separated by one or more whitespace characters (usually tabs, but spaces appear to work as well):
+offset – specifies the offset, in bytes, into the file of the data which is to be tested.
+type – the type of the data to be tested (see here for a list of all possible values) .
+test – the value to be compared with the value from the file.
+message – the message to be printed if the comparison succeeds
+* `file -C -m <your magic file>`
+* `file -m <your magic file>`
+
+
+
