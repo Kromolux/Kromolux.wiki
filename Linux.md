@@ -252,3 +252,6 @@ How to install Valgrind on Linux?
 How to check actual Valgrind version?
 * type `valgrind --version`
 
+How to check for memory leaks?
+* use `valgrind --leak-check=full <executeble file>`
+
