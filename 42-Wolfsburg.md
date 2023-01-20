@@ -1,8 +1,14 @@
 What is the 42 School mail address? - `<username>@student.42wolfsburg.de`
 
+How to add the header to Vscode? `goto Workspace ⇒ extensions ⇒ 42 header`
+
 How to add the 42 header into my .c file?
 * `Windows - CTRL + ALT + H`
 * `Mac - <btn> CMD + ALT + H`
+
+How to check my code by norminette?
+* `norminette [-h] [-d] [-o] [-v] [--cfile CFILE] [--hfile HFILE] [--filename FILENAME] [-R R] [file [file ...]]`
+* type `norminette -R CheckForbiddenSourceHeader <filename>` in the terminal
 
 How to set up my project for evaluation?
 1. Goto the Intra page
