@@ -68,7 +68,9 @@ How to move the git HEAD 3 commit’s back?
 How to make the actual HEAD to the origin master?
 * `git push --force`
 
-
+How to discard changes made on a local machine for pulling git repository?
+* `git reset –hard`
+* `git clean -fxd`
 
 
 
