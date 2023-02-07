@@ -270,3 +270,6 @@ How to use my own library?
 * `gcc -Wall -Wextra -Werror <filename1> -L. -lstr`
 * `-I <dir>` Add directory to include search path
 * `-L <dir>` Add directory to library search path
+
+How search for all files of a specific type?
+* `find . -type f 2>/dev/null | grep -e .pdf$`
