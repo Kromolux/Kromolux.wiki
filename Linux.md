@@ -18,6 +18,12 @@ How to change the folder/directory
 * type `cd` to go fast to the root directory
 * pressing TAB will auto-complete the file/folder name
 
+How to change the root user password?
+* sudo passwd root
+
+How to change to the root user?
+* su -
+
 How to deletea whole folder with all content in it?
 * `rmdir [−p] <dir...>`
 * `rm -rf <foldername>`
@@ -239,6 +245,9 @@ message – the message to be printed if the comparison succeeds
 
 How to check occupied space on disk?
 * `du -sh *`
+* 
+* fdisk -l
+* lsblk
 
 How to create my own Makefile?
 * `touch Makefile` to create the file
