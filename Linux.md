@@ -1,6 +1,12 @@
-How to clear the terminal screen? `CTRL + L`
+How to clear the terminal screen?<br>
+`CTRL + L` will move the terminal down<br>
+`clear` will clear it really.
 
 How to execute a file in the terminal? `./<filename>` `bash ~/../../ <filename>`
+
+How to install a .deb file? `sudo apt install ./<filename>.deb`
+
+How to fix broken installations? `sudo apt update && sudo apt upgrade && sudo apt --fix-broken install`
 
 How to read the manual in shell? `man <parameter>`
 
