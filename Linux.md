@@ -288,3 +288,6 @@ How to use my own library?
 
 How search for all files of a specific type?
 * `find . -type f 2>/dev/null | grep -e .pdf$`
+
+How to list USB devices?
+* `lsusb`
