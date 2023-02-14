@@ -291,3 +291,6 @@ How search for all files of a specific type?
 
 How to list USB devices?
 * `lsusb`
+
+How to show mounted drives?
+* `fdisk -l`
