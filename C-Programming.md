@@ -51,3 +51,46 @@ How to copy a string in C?
 char *strcpy(char *dest, const char *src);
 char *strncpy(char *dest, const char *src, size_t n);
 ```
+
+How to read userinput?
+```C
+int main(void) 
+{
+    char c;
+    scanf("%c%*c", &c); //reads one character discards buffer
+
+    char word[100];
+    scanf("%s%*c", word); //reads one word discards buffer
+
+    char string[100];
+    scanf("%[^\n]%*c", string); //reads one line till it finds '\n' discards buffer
+    // [] is the scanset character
+    // ^\n stands for taking input until a newline is encountered.
+    // Then, with this %*c, it reads the newline character and here, the used * indicates that this newline character is discarded.
+
+    printf("%c\n%s\n%s\n", c, word, string); 
+    return (0);
+}
+```
+
+How to work with function pointers?
+```C
+void (*moveX)(void) = NULL; // declaring function pointer and initialising with NULL
+moveX = &aFunction; // assigning function to pointer
+(*moveX)(); // execution of function
+```
+
+How to work with a struct?
+```C
+typedef struct Pos
+{
+    int y;
+    int x;
+} t_Pos;
+...
+
+t_Pos point;
+point.y = 1;
+point.x = 4;
+
+```
