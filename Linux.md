@@ -294,3 +294,20 @@ How to list USB devices?
 
 How to show mounted drives?
 * `fdisk -l`
+
+How to create a SSH Key?
+* `ssh-keygen -t rsa`
+* `<folder>/.ssh/ih_rsa.pub`
+
+How to mount drives?
+* `sudo mount -v -t ext4 /dev/sdb3 $LFS`
+* `sudo mount -v -t vfat /dev/sdb1 $LFS/boot`
+* `sudo /sbin/swapon -v /dev/sdb2`
+
+How to check the swap partion?
+* `cat /proc/swaps`
+
+How to check partions and disks?
+* `fdisk -l`
+* `df -h`
+* `lsblk`
