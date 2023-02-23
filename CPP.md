@@ -60,6 +60,7 @@ int main(void)
 `The sum of x and y equals = 8`
 
 How to protect a template for being used with valid datatypes only?
+* `requires in template`
 ```CPP
 template<typename T>
 requires std::integral<T> || std::floating_point<T>
@@ -67,4 +68,19 @@ T arg42(const T &arg)
 {
   return (arg + 42);
 }
+```
+* `requires concept in template`
+```CPP
+template<typename T>
+concept Numeric = std::integral<T> || std::floating_point<T>;
+
+template<typename T>
+requires Numeric<T>
+...
+```
+* `concept in template declaration`
+```CPP
+...
+template<Numeric T>
+...
 ```
