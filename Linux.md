@@ -311,3 +311,14 @@ How to check partions and disks?
 * `fdisk -l`
 * `df -h`
 * `lsblk`
+
+How to show files/folders in treeview?
+* use [tree](https://www.cyberciti.biz/faq/linux-show-directory-structure-command-line/)
+* `sudo apt-get install tree`
+* `tree --help` || `man tree`
+
+How to open a new terminal?
+* shortcut `ALT + CTRL + T`
+
+How to open a new tab inside a terminal?
+* shortcut `ALT + CTRL + N`
