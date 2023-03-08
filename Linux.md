@@ -320,5 +320,8 @@ How to show files/folders in treeview?
 How to open a new terminal?
 * shortcut `ALT + CTRL + T`
 
+Hot to open a new terminal from the current path in a new window?
+* shortcut `CTRL + SHIFT + N`
+
 How to open a new tab inside a terminal?
-* shortcut `ALT + CTRL + N`
+* shortcut `CTRL + SHIFT + T`
